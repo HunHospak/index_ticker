@@ -1,7 +1,7 @@
 {
   "service": "index_ticker",
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T17:38:17+00:00",
+  "generated_at": "2026-12-02T22:52:08+00:00",
   "status": "active",
   "ttl_hours": 6,
   "data": {
@@ -9,36 +9,36 @@
       {
         "symbol": "^GSPC",
         "label": "S&P 500",
-        "price": 7414.04,
-        "change_pct": 0.13,
+        "price": 7401.26,
+        "change_pct": -0.04,
         "price_observation_date": "2026-12-02"
       },
       {
         "symbol": "^IXIC",
         "label": "Nasdaq",
-        "price": 24712.91,
-        "change_pct": -0.35,
+        "price": 24689.01,
+        "change_pct": -0.45,
         "price_observation_date": "2026-12-02"
       },
       {
         "symbol": "^DJI",
         "label": "Dow",
-        "price": 51322.65,
-        "change_pct": 0.76,
+        "price": 51257.32,
+        "change_pct": 0.63,
         "price_observation_date": "2026-12-02"
       },
       {
         "symbol": "^RUT",
         "label": "Russell 2000",
-        "price": 2780.22,
-        "change_pct": 0.51,
+        "price": 2781.24,
+        "change_pct": 0.55,
         "price_observation_date": "2026-12-02"
       },
       {
         "symbol": "^VIX",
         "label": "VIX",
-        "price": 18.77,
-        "change_pct": -2.54,
+        "price": 18.38,
+        "change_pct": -4.57,
         "price_observation_date": "2026-12-02"
       },
       {
