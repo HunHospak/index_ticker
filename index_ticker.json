@@ -1,7 +1,7 @@
 {
   "service": "index_ticker",
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T08:54:50+00:00",
+  "generated_at": "2026-12-04T11:07:24+00:00",
   "status": "active",
   "ttl_hours": 6,
   "data": {
@@ -37,22 +37,22 @@
       {
         "symbol": "^VIX",
         "label": "VIX",
-        "price": 21.29,
-        "change_pct": 15.33,
+        "price": 20.53,
+        "change_pct": 11.21,
         "price_observation_date": "2026-12-04"
       },
       {
         "symbol": "^FTSE",
         "label": "FTSE 100",
-        "price": 10964.39,
-        "change_pct": 0.35,
+        "price": 10979.92,
+        "change_pct": 0.49,
         "price_observation_date": "2026-12-04"
       },
       {
         "symbol": "^GDAXI",
         "label": "DAX",
-        "price": 25763.12,
-        "change_pct": -0.19,
+        "price": 25872.61,
+        "change_pct": 0.23,
         "price_observation_date": "2026-12-04"
       },
       {
