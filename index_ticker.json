@@ -1,7 +1,7 @@
 {
   "service": "index_ticker",
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T14:01:58+00:00",
+  "generated_at": "2026-12-04T21:26:25+00:00",
   "status": "active",
   "ttl_hours": 6,
   "data": {
@@ -9,58 +9,58 @@
       {
         "symbol": "^GSPC",
         "label": "S&P 500",
-        "price": 7405.98,
-        "change_pct": 0.06,
-        "price_observation_date": "2026-12-03"
+        "price": 7297.07,
+        "change_pct": -1.47,
+        "price_observation_date": "2026-12-04"
       },
       {
         "symbol": "^IXIC",
         "label": "Nasdaq",
-        "price": 24773.02,
-        "change_pct": 0.34,
-        "price_observation_date": "2026-12-03"
+        "price": 24186.78,
+        "change_pct": -2.37,
+        "price_observation_date": "2026-12-04"
       },
       {
         "symbol": "^DJI",
         "label": "Dow",
-        "price": 51156.87,
-        "change_pct": -0.2,
-        "price_observation_date": "2026-12-03"
+        "price": 50760.79,
+        "change_pct": -0.77,
+        "price_observation_date": "2026-12-04"
       },
       {
         "symbol": "^RUT",
         "label": "Russell 2000",
-        "price": 2778.7,
-        "change_pct": -0.09,
-        "price_observation_date": "2026-12-03"
+        "price": 2772.9,
+        "change_pct": -0.21,
+        "price_observation_date": "2026-12-04"
       },
       {
         "symbol": "^VIX",
         "label": "VIX",
-        "price": 19.17,
-        "change_pct": 3.85,
+        "price": 21.83,
+        "change_pct": 18.26,
         "price_observation_date": "2026-12-04"
       },
       {
         "symbol": "^FTSE",
         "label": "FTSE 100",
-        "price": 11011.72,
-        "change_pct": 0.78,
+        "price": 10976.26,
+        "change_pct": 0.46,
         "price_observation_date": "2026-12-04"
       },
       {
         "symbol": "^GDAXI",
         "label": "DAX",
-        "price": 25971.69,
-        "change_pct": 0.62,
+        "price": 25917.05,
+        "change_pct": 0.4,
         "price_observation_date": "2026-12-04"
       },
       {
         "symbol": "^N225",
         "label": "Nikkei 225",
-        "price": 59944.73,
-        "change_pct": -2.7,
-        "price_observation_date": "2026-12-04"
+        "price": 61609.9,
+        "change_pct": 1.61,
+        "price_observation_date": "2026-12-03"
       }
     ],
     "count": 8,
