@@ -1,7 +1,7 @@
 {
   "service": "index_ticker",
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T03:41:50+00:00",
+  "generated_at": "2026-12-05T08:14:14+00:00",
   "status": "active",
   "ttl_hours": 6,
   "data": {
@@ -30,7 +30,7 @@
       {
         "symbol": "^RUT",
         "label": "Russell 2000",
-        "price": 2772.9,
+        "price": 2772.91,
         "change_pct": -0.21,
         "price_observation_date": "2026-12-04"
       },
