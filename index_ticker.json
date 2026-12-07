@@ -1,7 +1,7 @@
 {
   "service": "index_ticker",
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T22:52:29+00:00",
+  "generated_at": "2026-12-07T09:59:44+00:00",
   "status": "active",
   "ttl_hours": 6,
   "data": {
@@ -37,34 +37,34 @@
       {
         "symbol": "^VIX",
         "label": "VIX",
-        "price": 21.67,
-        "change_pct": 17.39,
-        "price_observation_date": "2026-12-04"
+        "price": 21.53,
+        "change_pct": -0.65,
+        "price_observation_date": "2026-12-07"
       },
       {
         "symbol": "^FTSE",
         "label": "FTSE 100",
-        "price": 10976.3,
-        "change_pct": 0.46,
-        "price_observation_date": "2026-12-04"
+        "price": 10980.89,
+        "change_pct": 0.04,
+        "price_observation_date": "2026-12-07"
       },
       {
         "symbol": "^GDAXI",
         "label": "DAX",
-        "price": 25917.05,
-        "change_pct": 0.4,
-        "price_observation_date": "2026-12-04"
+        "price": 25914.16,
+        "change_pct": -0.01,
+        "price_observation_date": "2026-12-07"
       },
       {
         "symbol": "^N225",
         "label": "Nikkei 225",
-        "price": 59944.73,
-        "change_pct": -2.7,
-        "price_observation_date": "2026-12-04"
+        "price": 59623.36,
+        "change_pct": -0.54,
+        "price_observation_date": "2026-12-07"
       }
     ],
     "count": 8,
-    "as_of": "2026-12-06",
+    "as_of": "2026-12-07",
     "disclaimer": "Index levels from public market data, delayed. Informational only."
   }
 }
