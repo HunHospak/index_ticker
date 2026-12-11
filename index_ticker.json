@@ -1,7 +1,7 @@
 {
   "service": "index_ticker",
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T15:30:01+00:00",
+  "generated_at": "2026-12-11T06:30:00+00:00",
   "status": "active",
   "ttl_hours": 6,
   "data": {
@@ -9,62 +9,62 @@
       {
         "symbol": "^GSPC",
         "label": "S&P 500",
-        "price": 7158.44,
-        "change_pct": -1.37,
+        "price": 7046.57,
+        "change_pct": -2.91,
         "price_observation_date": "2026-12-10"
       },
       {
         "symbol": "^IXIC",
         "label": "Nasdaq",
-        "price": 23791.61,
-        "change_pct": -1.13,
+        "price": 23334.34,
+        "change_pct": -3.03,
         "price_observation_date": "2026-12-10"
       },
       {
         "symbol": "^DJI",
         "label": "Dow",
-        "price": 49761.44,
-        "change_pct": -1.92,
+        "price": 49148.59,
+        "change_pct": -3.13,
         "price_observation_date": "2026-12-10"
       },
       {
         "symbol": "^RUT",
         "label": "Russell 2000",
-        "price": 2697.1,
-        "change_pct": -1.38,
+        "price": 2653.03,
+        "change_pct": -2.99,
         "price_observation_date": "2026-12-10"
       },
       {
         "symbol": "^VIX",
         "label": "VIX",
-        "price": 21.62,
-        "change_pct": 4.29,
+        "price": 26.23,
+        "change_pct": 26.53,
         "price_observation_date": "2026-12-10"
       },
       {
         "symbol": "^FTSE",
         "label": "FTSE 100",
-        "price": 10934.05,
-        "change_pct": -0.4,
+        "price": 10877.3,
+        "change_pct": -0.92,
         "price_observation_date": "2026-12-10"
       },
       {
         "symbol": "^GDAXI",
         "label": "DAX",
-        "price": 25788.62,
-        "change_pct": -0.72,
+        "price": 25605.05,
+        "change_pct": -1.43,
         "price_observation_date": "2026-12-10"
       },
       {
         "symbol": "^N225",
         "label": "Nikkei 225",
-        "price": 59354.99,
-        "change_pct": -1.1,
-        "price_observation_date": "2026-12-09"
+        "price": 57630.18,
+        "change_pct": -3.65,
+        "price_observation_date": "2026-12-11"
       }
     ],
     "count": 8,
-    "as_of": "2026-12-10",
+    "as_of": "2026-12-11",
     "disclaimer": "Index levels from public market data, delayed. Informational only."
   }
 }
