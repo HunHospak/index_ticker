@@ -1,7 +1,7 @@
 {
   "service": "index_ticker",
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T00:00:12+00:00",
+  "generated_at": "2026-12-14T15:53:25+00:00",
   "status": "active",
   "ttl_hours": 6,
   "data": {
@@ -9,51 +9,51 @@
       {
         "symbol": "^GSPC",
         "label": "S&P 500",
-        "price": 7066.17,
-        "change_pct": 0.28,
-        "price_observation_date": "2026-12-11"
+        "price": 7092.87,
+        "change_pct": 0.38,
+        "price_observation_date": "2026-12-14"
       },
       {
         "symbol": "^IXIC",
         "label": "Nasdaq",
-        "price": 23587.96,
-        "change_pct": 1.09,
-        "price_observation_date": "2026-12-11"
+        "price": 23761.03,
+        "change_pct": 0.73,
+        "price_observation_date": "2026-12-14"
       },
       {
         "symbol": "^DJI",
         "label": "Dow",
-        "price": 48993.88,
-        "change_pct": -0.31,
-        "price_observation_date": "2026-12-11"
+        "price": 49001.04,
+        "change_pct": 0.01,
+        "price_observation_date": "2026-12-14"
       },
       {
         "symbol": "^RUT",
         "label": "Russell 2000",
-        "price": 2646.16,
-        "change_pct": -0.26,
-        "price_observation_date": "2026-12-11"
+        "price": 2656.53,
+        "change_pct": 0.39,
+        "price_observation_date": "2026-12-14"
       },
       {
         "symbol": "^VIX",
         "label": "VIX",
-        "price": 23.25,
-        "change_pct": -11.36,
-        "price_observation_date": "2026-12-11"
+        "price": 22.38,
+        "change_pct": -3.74,
+        "price_observation_date": "2026-12-14"
       },
       {
         "symbol": "^FTSE",
         "label": "FTSE 100",
-        "price": 10790.9,
-        "change_pct": -0.79,
-        "price_observation_date": "2026-12-11"
+        "price": 10789.39,
+        "change_pct": -0.01,
+        "price_observation_date": "2026-12-14"
       },
       {
         "symbol": "^GDAXI",
         "label": "DAX",
-        "price": 25315.6,
-        "change_pct": -1.13,
-        "price_observation_date": "2026-12-11"
+        "price": 25433.74,
+        "change_pct": 0.47,
+        "price_observation_date": "2026-12-14"
       },
       {
         "symbol": "^N225",
