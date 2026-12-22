@@ -1,7 +1,7 @@
 {
   "service": "index_ticker",
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T21:37:11+00:00",
+  "generated_at": "2026-12-22T02:53:18+00:00",
   "status": "active",
   "ttl_hours": 6,
   "data": {
@@ -44,7 +44,7 @@
       {
         "symbol": "^FTSE",
         "label": "FTSE 100",
-        "price": 10753.45,
+        "price": 10753.5,
         "change_pct": 0.64,
         "price_observation_date": "2026-12-21"
       },
@@ -58,13 +58,13 @@
       {
         "symbol": "^N225",
         "label": "Nikkei 225",
-        "price": 60482.35,
-        "change_pct": 1.2,
-        "price_observation_date": "2026-12-18"
+        "price": 61489.32,
+        "change_pct": 0.08,
+        "price_observation_date": "2026-12-22"
       }
     ],
     "count": 8,
-    "as_of": "2026-12-21",
+    "as_of": "2026-12-22",
     "disclaimer": "Index levels from public market data, delayed. Informational only."
   }
 }
