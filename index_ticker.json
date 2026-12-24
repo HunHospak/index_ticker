@@ -1,7 +1,7 @@
 {
   "service": "index_ticker",
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T23:52:13+00:00",
+  "generated_at": "2026-12-24T02:48:41+00:00",
   "status": "active",
   "ttl_hours": 6,
   "data": {
@@ -10,61 +10,61 @@
         "symbol": "^GSPC",
         "label": "S&P 500",
         "price": 7378.44,
-        "change_pct": 0.4,
+        "change_pct": 0.82,
         "price_observation_date": "2026-12-23"
       },
       {
         "symbol": "^IXIC",
         "label": "Nasdaq",
         "price": 25028.96,
-        "change_pct": 0.05,
+        "change_pct": 1.14,
         "price_observation_date": "2026-12-23"
       },
       {
         "symbol": "^DJI",
         "label": "Dow",
         "price": 50106.46,
-        "change_pct": 0.62,
+        "change_pct": 0.65,
         "price_observation_date": "2026-12-23"
       },
       {
         "symbol": "^RUT",
         "label": "Russell 2000",
         "price": 2688.78,
-        "change_pct": -0.26,
+        "change_pct": 0.44,
         "price_observation_date": "2026-12-23"
       },
       {
         "symbol": "^VIX",
         "label": "VIX",
         "price": 15.68,
-        "change_pct": -7.76,
+        "change_pct": -9.63,
         "price_observation_date": "2026-12-23"
       },
       {
         "symbol": "^FTSE",
         "label": "FTSE 100",
-        "price": 10907.42,
-        "change_pct": 1.43,
+        "price": 10907.4,
+        "change_pct": 0.97,
         "price_observation_date": "2026-12-23"
       },
       {
         "symbol": "^GDAXI",
         "label": "DAX",
-        "price": 25786.97,
-        "change_pct": 1.26,
-        "price_observation_date": "2026-12-21"
+        "price": 26305.62,
+        "change_pct": 1.41,
+        "price_observation_date": "2026-12-23"
       },
       {
         "symbol": "^N225",
         "label": "Nikkei 225",
-        "price": 61438.76,
-        "change_pct": 1.58,
-        "price_observation_date": "2026-12-21"
+        "price": 60517.11,
+        "change_pct": 0.53,
+        "price_observation_date": "2026-12-24"
       }
     ],
     "count": 8,
-    "as_of": "2026-12-23",
+    "as_of": "2026-12-24",
     "disclaimer": "Index levels from public market data, delayed. Informational only."
   }
 }
