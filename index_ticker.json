@@ -1,7 +1,7 @@
 {
   "service": "index_ticker",
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T07:46:21+00:00",
+  "generated_at": "2026-12-25T16:42:49+00:00",
   "status": "active",
   "ttl_hours": 6,
   "data": {
@@ -58,9 +58,9 @@
       {
         "symbol": "^N225",
         "label": "Nikkei 225",
-        "price": 60245.04,
-        "change_pct": -0.61,
-        "price_observation_date": "2026-12-25"
+        "price": 60615.39,
+        "change_pct": 0.7,
+        "price_observation_date": "2026-12-24"
       }
     ],
     "count": 8,
