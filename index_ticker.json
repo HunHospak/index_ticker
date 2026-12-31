@@ -1,7 +1,7 @@
 {
   "service": "index_ticker",
   "schema_version": "1.0",
-  "generated_at": "2026-12-30T20:09:23+00:00",
+  "generated_at": "2026-12-31T01:05:01+00:00",
   "status": "active",
   "ttl_hours": 6,
   "data": {
@@ -9,51 +9,51 @@
       {
         "symbol": "^GSPC",
         "label": "S&P 500",
-        "price": 7304.2,
-        "change_pct": -1.21,
+        "price": 7331.44,
+        "change_pct": -0.84,
         "price_observation_date": "2026-12-30"
       },
       {
         "symbol": "^IXIC",
         "label": "Nasdaq",
-        "price": 24598.32,
-        "change_pct": -1.36,
+        "price": 24729.82,
+        "change_pct": -0.83,
         "price_observation_date": "2026-12-30"
       },
       {
         "symbol": "^DJI",
         "label": "Dow",
-        "price": 49861.88,
-        "change_pct": -1.18,
+        "price": 49962.51,
+        "change_pct": -0.98,
         "price_observation_date": "2026-12-30"
       },
       {
         "symbol": "^RUT",
         "label": "Russell 2000",
-        "price": 2638.8,
-        "change_pct": -1.77,
+        "price": 2645.17,
+        "change_pct": -1.53,
         "price_observation_date": "2026-12-30"
       },
       {
         "symbol": "^VIX",
         "label": "VIX",
-        "price": 17.15,
-        "change_pct": 10.29,
+        "price": 16.82,
+        "change_pct": 8.17,
         "price_observation_date": "2026-12-30"
       },
       {
         "symbol": "^FTSE",
         "label": "FTSE 100",
-        "price": 10948.63,
-        "change_pct": 0.03,
-        "price_observation_date": "2026-12-30"
+        "price": 10945.5,
+        "change_pct": 0.07,
+        "price_observation_date": "2026-12-29"
       },
       {
         "symbol": "^GDAXI",
         "label": "DAX",
-        "price": 26585.06,
-        "change_pct": 0.35,
-        "price_observation_date": "2026-12-30"
+        "price": 26493.64,
+        "change_pct": 0.15,
+        "price_observation_date": "2026-12-29"
       },
       {
         "symbol": "^N225",
@@ -64,7 +64,7 @@
       }
     ],
     "count": 8,
-    "as_of": "2026-12-30",
+    "as_of": "2026-12-31",
     "disclaimer": "Index levels from public market data, delayed. Informational only."
   }
 }
