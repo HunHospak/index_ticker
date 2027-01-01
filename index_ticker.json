@@ -1,7 +1,7 @@
 {
   "service": "index_ticker",
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T17:37:45+00:00",
+  "generated_at": "2027-01-01T20:46:07+00:00",
   "status": "active",
   "ttl_hours": 6,
   "data": {
