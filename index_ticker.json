@@ -1,7 +1,7 @@
 {
   "service": "index_ticker",
   "schema_version": "1.0",
-  "generated_at": "2027-01-01T01:35:59+00:00",
+  "generated_at": "2027-01-01T02:56:34+00:00",
   "status": "active",
   "ttl_hours": 6,
   "data": {
@@ -44,9 +44,9 @@
       {
         "symbol": "^FTSE",
         "label": "FTSE 100",
-        "price": 10948.6,
-        "change_pct": 0.03,
-        "price_observation_date": "2026-12-30"
+        "price": 10960.3,
+        "change_pct": 0.11,
+        "price_observation_date": "2026-12-31"
       },
       {
         "symbol": "^GDAXI",
